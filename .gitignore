@@ -1,0 +1,15 @@
+# Build outputs and IDE metadata
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.launch
+.cproject
+.project
+.settings/
+.vscode/
